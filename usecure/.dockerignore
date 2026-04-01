@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data (mount as volumes at runtime)
+rules/
+output/
+temp/
+*.csv
+
+# Dev/test files
+test_api.py
+generate_sample_data.py
+sample_transactions.csv
+*.postman_collection.json
+quickstart.bat
+quickstart.sh
+
+# Docs
+*.md
+
+# Git
+.git/
+.gitignore
+
+# Env
+.env
+*.env

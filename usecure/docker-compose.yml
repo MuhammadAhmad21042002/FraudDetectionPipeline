@@ -1,0 +1,14 @@
+services:
+  fraud-api:
+    build: .
+    container_name: fraud-api
+    restart: unless-stopped
+    networks:
+      - atlas_backend
+    expose:
+      - "8000"
+
+networks:
+  atlas_backend:
+    external: true
+    name: atlas-backend
